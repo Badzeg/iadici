@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="fr-CA" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IAdici | Formations IA à Québec et dans la Capitale-Nationale — L'intelligence artificielle d'ici</title>
+  <meta name="description" content="Formations pratiques en intelligence artificielle pour les PME et professionnels de Québec, de la Capitale-Nationale et des environs. Claude, ChatGPT, Copilot et Gemini, automatisation et gouvernance Loi 25, en présentiel ou en ligne.">
+  <link rel="canonical" href="https://iadici.ca/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_CA">
+  <meta property="og:site_name" content="IAdici">
+  <meta property="og:url" content="https://iadici.ca/">
+  <meta property="og:title" content="IAdici | Formations IA à Québec et dans la Capitale-Nationale">
+  <meta property="og:description" content="Formations pratiques en intelligence artificielle pour les PME et professionnels de Québec, de la Capitale-Nationale et des environs.">
+  
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Configuration Tailwind personnalisée aux couleurs du Québec -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            quebec: {
+              deep: '#002266',
+              blue: '#003399',
+              royal: '#1E50B5',
+              sky: '#EBF2FF',
+              ice: '#F8FAFC',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-quebec-ice text-slate-800 font-sans antialiased selection:bg-quebec-blue selection:text-white overflow-x-hidden">
+
+  <!-- =====================================================================
+       1) NAVIGATION STICKY
+       ===================================================================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo IAdici : Érable & Trèfle stylisés avec circuits IA -->
+        <a href="#" class="flex items-center gap-3.5 group" aria-label="Accueil IAdici">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-quebec-blue to-quebec-royal flex items-center justify-center shadow-md shadow-quebec-blue/20 group-hover:scale-105 transition-transform">
+            <svg class="w-7 h-7 text-white" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Feuille d'érable supérieure stylisée -->
+              <path d="M20 4L22.6 10.5L28 9.2L25.5 15.2L30 17.5L23.5 19.5H16.5L10 17.5L14.5 15.2L12 9.2L17.4 10.5L20 4Z" fill="white" fill-opacity="0.95"/>
+              <!-- Folioles latérales façon trèfle -->
+              <circle cx="13" cy="24" r="4.5" stroke="white" stroke-width="2" fill="#1E50B5"/>
+              <circle cx="27" cy="24" r="4.5" stroke="white" stroke-width="2" fill="#1E50B5"/>
+              <!-- Tige et nœuds de circuit IA -->
+              <path d="M20 19.5V34M13 24H18M27 24H22" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="20" cy="34" r="2.2" fill="#93C5FD"/>
+              <circle cx="13" cy="24" r="1.6" fill="#93C5FD"/>
+              <circle cx="27" cy="24" r="1.6" fill="#93C5FD"/>
+            </svg>
+          </div>
+          <div>
+            <span class="font-display font-extrabold text-2xl tracking-tight text-quebec-blue">IA<span class="text-quebec-royal">dici</span></span>
+            <span class="block text-[11px] font-medium text-slate-500 tracking-wide">L'intelligence artificielle d'ici</span>
+          </div>
+        </a>
+
+        <!-- Menu Desktop -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+          <a href="#formations" class="hover:text-quebec-blue transition-colors">Formations</a>
+          <a href="#formateurs" class="hover:text-quebec-blue transition-colors">Formateurs</a>
+          <a href="#apropos" class="hover:text-quebec-blue transition-colors">À propos</a>
+          <a href="#youtube" class="inline-flex items-center gap-1.5 hover:text-red-600 transition-colors">
+            <svg class="w-4 h-4 text-red-600" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            <span>Chaîne YouTube</span>
+          </a>
+          <a href="#soumission" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-quebec-blue hover:bg-quebec-royal text-white font-semibold shadow-md shadow-quebec-blue/20 transition-all transform hover:-translate-y-0.5">
+            <span>Demander une soumission</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </a>
+        </nav>
+
+        <!-- Bouton Menu Mobile -->
+        <button id="mobile-menu-btn" aria-label="Ouvrir le menu" class="lg:hidden p-2.5 rounded-xl bg-slate-100 text-quebec-blue hover:bg-quebec-sky border border-slate-200">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Mobile Déroulant -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+      <a href="#formations" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-quebec-sky hover:text-quebec-blue">Formations</a>
+      <a href="#formateurs" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-quebec-sky hover:text-quebec-blue">Formateurs</a>
+      <a href="#apropos" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-quebec-sky hover:text-quebec-blue">À propos</a>
+      <a href="#youtube" class="mobile-link block px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-red-50 hover:text-red-600">Chaîne YouTube IAdici</a>
+      <a href="#soumission" class="mobile-link block text-center px-4 py-3.5 rounded-xl bg-quebec-blue text-white font-semibold shadow-md mt-2">
+        Demander une soumission
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =====================================================================
+         2) SECTION HÉRO (BLEU FLEURDELISÉ & BLANC PUR)
+         ===================================================================== -->
+    <section class="relative overflow-hidden bg-gradient-to-br from-quebec-deep via-quebec-blue to-quebec-royal text-white py-20 lg:py-28 px-4 sm:px-6 lg:px-8">
+      <!-- Motif géométrique discret en arrière-plan -->
+      <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#ffffff 1.25px, transparent 1.25px); background-size: 28px 28px;"></div>
+      
+      <div class="relative z-10 max-w-7xl mx-auto grid lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Texte principal -->
+        <div class="lg:col-span-7 space-y-7 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/15 backdrop-blur-sm border border-white/25 text-white text-xs sm:text-sm font-medium">
+            <span class="w-2 h-2 rounded-full bg-sky-300 animate-pulse"></span>
+            <span>Formations pratiques à Québec, dans la Capitale-Nationale et en ligne</span>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.4rem] font-extrabold leading-[1.12] tracking-tight">
+            Maîtrisez l’intelligence artificielle avec des experts <span class="text-sky-200 underline decoration-sky-300/60 decoration-4 underline-offset-8">d’ici</span>
+          </h1>
+
+          <p class="text-lg sm:text-xl text-blue-100 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Aidez vos équipes et votre PME québécoise à gagner en productivité grâce à l’IA générative, l’automatisation de vos processus d’affaires et une gouvernance conforme à la <strong class="text-white font-semibold">Loi 25</strong>.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+            <a href="#formations" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white hover:bg-sky-50 text-quebec-blue font-bold text-base shadow-xl shadow-black/15 transition-all transform hover:-translate-y-0.5 text-center">
+              Explorer nos formations
+            </a>
+            <a href="#soumission" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-quebec-deep/60 hover:bg-quebec-deep text-white font-semibold text-base border border-white/30 transition-all text-center">
+              Demander une soumission
+            </a>
+          </div>
+
+          <!-- Repères Québec -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/20 max-w-xl mx-auto lg:mx-0 text-left">
+            <div>
+              <p class="font-display text-xl sm:text-2xl font-bold text-white">100% Pratique</p>
+              <p class="text-xs sm:text-sm text-blue-200">Cas réels de PME d'ici</p>
+            </div>
+            <div>
+              <p class="font-display text-xl sm:text-2xl font-bold text-sky-200">Loi 25 & TI</p>
+              <p class="text-xs sm:text-sm text-blue-200">Sécurité des données</p>
+            </div>
+            <div>
+              <p class="font-display text-xl sm:text-2xl font-bold text-white">Loi 90</p>
+              <p class="text-xs sm:text-sm text-blue-200">Selon les critères d'admissibilité en vigueur au Québec</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte visuelle de valeur ajoutée -->
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl bg-white text-slate-800 p-6 sm:p-8 shadow-2xl border border-blue-100">
+            <div class="flex items-center justify-between pb-4 mb-5 border-b border-slate-100">
+              <div class="flex items-center gap-2.5">
+                <span class="w-3 h-3 rounded-full bg-quebec-blue"></span>
+                <span class="font-display font-bold text-sm text-quebec-blue uppercase tracking-wider">Parcours Entreprise Québec</span>
+              </div>
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-quebec-sky text-quebec-blue">En ligne ou sur place</span>
+            </div>
+
+            <div class="space-y-4">
+              <div class="p-4 rounded-2xl bg-quebec-ice border border-slate-200/80 flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-quebec-blue text-white flex items-center justify-center shrink-0 font-bold text-sm">01</div>
+                <div>
+                  <h2 class="font-bold text-sm text-slate-900">IA Générative & Rédaction d'affaires</h2>
+                  <p class="text-xs text-slate-600 mt-1">Claude, ChatGPT, Copilot et Gemini maîtrisés en français québécois pour vos soumissions, courriels et rapports.</p>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-quebec-ice border border-slate-200/80 flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-quebec-royal text-white flex items-center justify-center shrink-0 font-bold text-sm">02</div>
+                <div>
+                  <h2 class="font-bold text-sm text-slate-900">Microsoft Copilot & Automatisation</h2>
+                  <p class="text-xs text-slate-600 mt-1">Intégration directe dans Teams, Excel, Outlook et vos flux opérationnels sans programmation complexe.</p>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-quebec-ice border border-slate-200/80 flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-quebec-deep text-white flex items-center justify-center shrink-0 font-bold text-sm">03</div>
+                <div>
+                  <h2 class="font-bold text-sm text-slate-900">Gouvernance & Conformité Loi 25</h2>
+                  <p class="text-xs text-slate-600 mt-1">Protection des renseignements personnels, paramétrage confidentiel et politique interne d'utilisation de l'IA.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3) CATALOGUE DES FORMATIONS AVEC FILTRES DYNAMIQUES
+         ===================================================================== -->
+    <section id="formations" class="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto space-y-3 mb-12">
+        <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-quebec-sky text-quebec-blue">
+          Catalogue des formations
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900">
+          Des formations concrètes pour vos équipes d’ici
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg">
+          Choisissez le parcours adapté à votre organisation. Chaque formation peut être offerte en ligne en direct ou en présentiel à Québec, dans la Capitale-Nationale et ses environs.
+        </p>
+      </div>
+
+      <!-- Filtres dynamiques -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-12" role="tablist" aria-label="Filtrer les formations">
+        <button type="button" data-filter="all" class="filter-btn active px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-quebec-blue text-white shadow-md shadow-quebec-blue/20">
+          Tous
+        </button>
+        <button type="button" data-filter="initiation" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-slate-700 hover:bg-quebec-sky hover:text-quebec-blue border border-slate-200">
+          Initiation
+        </button>
+        <button type="button" data-filter="productivite" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-slate-700 hover:bg-quebec-sky hover:text-quebec-blue border border-slate-200">
+          Productivité & Bureautique
+        </button>
+        <button type="button" data-filter="strategie" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-white text-slate-700 hover:bg-quebec-sky hover:text-quebec-blue border border-slate-200">
+          Stratégie & Automatisation
+        </button>
+      </div>
+
+      <!-- Grille des 4 formations -->
+      <div id="courses-grid" class="grid md:grid-cols-2 gap-8">
+        
+        <!-- Formation 1 : Initiation -->
+        <article data-category="initiation" class="course-card flex flex-col justify-between rounded-3xl bg-white border border-slate-200/90 hover:border-quebec-blue/50 p-7 sm:p-8 shadow-sm hover:shadow-xl transition-all duration-300">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+              <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-quebec-sky text-quebec-blue">
+                Niveau Initiation
+              </span>
+              <span class="text-xs font-semibold text-slate-500 flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-quebec-royal" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                1 jour (7 heures) • En ligne / En entreprise à Québec et environs
+              </span>
+            </div>
+
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-3">
+              Maîtriser l'IA générative au quotidien (Claude, ChatGPT, Copilot, Gemini)
+            </h3>
+            <p class="text-sm text-slate-600 mb-5 leading-relaxed">
+              Une immersion pratique avec Claude, ChatGPT, Copilot et Gemini pour comprendre comment formuler des requêtes efficaces, accélérer la rédaction de documents professionnels et vérifier la fiabilité des résultats sans risque pour vos données.
+            </p>
+
+            <div class="space-y-2.5 mb-7 pt-4 border-t border-slate-100">
+              <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Points clés du programme :</p>
+              <ul class="space-y-2 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-quebec-blue font-bold">✓</span>
+                  <span>Méthode structurée pour rédiger des requêtes (prompts) précises et adaptées au ton d'affaires québécois</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-quebec-blue font-bold">✓</span>
+                  <span>Synthèse de rapports volumineux, comptes rendus de réunions et préparation de courriels</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-quebec-blue font-bold">✓</span>
+                  <span>Bonnes pratiques de confidentialité et protection des renseignements (Loi 25)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-quebec-blue font-bold">✓</span>
+                  <span>Claude, ChatGPT, Copilot et Gemini côte à côte : forces de chacun et choix du bon outil selon la tâche</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <button type="button" data-course="Maîtriser l'IA générative au quotidien (Claude, ChatGPT, Copilot, Gemini)" class="select-course-btn w-full py-3.5 px-6 rounded-xl bg-quebec-sky hover:bg-quebec-blue text-quebec-blue hover:text-white font-bold text-sm transition-all flex items-center justify-center gap-2">
+            <span>Sélectionner pour une soumission</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </button>
+        </article>
+
+        <!-- Formation 2 : Productivité & Bureautique -->
+        <article data-category="productivite" class="course-card flex flex-col justify-between rounded-3xl bg-white border border-slate-200/90 hover:border-quebec-blue/50 p-7 sm:p-8 shadow-sm hover:shadow-xl transition-all duration-300">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+              <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-blue-100 text-quebec-deep">
+                Productivité & Bureautique
+              </span>
+              <span class="text-xs font-semibold text-slate-500 flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-quebec-royal" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                1 à 2 jours • En ligne / En entreprise à Québec et environs
+              </span>
+            </div>
+
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-3">
+              Microsoft Copilot & Automatisation des processus d'affaires (PME)
+            </h3>
+            <p class="text-sm text-slate-600 mb-5 leading-relaxed">
+              Exploitez pleinement l'écosystème Microsoft 365 avec Copilot, complété au besoin par Claude, ChatGPT ou Gemini, et des outils d'automatisation accessibles pour éliminer les tâches administratives répétitives au sein de votre PME.
+            </p>
+
+            <div class="space-y-2.5 mb-7 pt-4 border-t border-slate-100">
+              <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Points clés du programme :</p>
+              <ul class="space-y-2 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-quebec-blue font-bold">✓</span>
+                  <span>Copilot dans Word, Excel, PowerPoint, Outlook et résumés automatiques sur Teams</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-quebec-blue font-bold">✓</span>
+                  <span>Analyse rapide de tableaux financiers, listes de prix et suivis de projets</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-quebec-blue font-bold">✓</span>
+                  <span>Création de flux automatisés simples entre vos formulaires, courriels et ERP/CRM</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <button type="button" data-course="Microsoft Copilot & Automatisation des processus d'affaires (PME)" class="select-course-btn w-full py-3.5 px-6 rounded-xl bg-quebec-sky hover:bg-quebec-blue text-quebec-blue hover:text-white font-bold text-sm transition-all flex items-center justify-center gap-2">
+            <span>Sélectionner pour une soumission</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </button>
+        </article>
+
+        <!-- Formation 3 : Stratégie & Automatisation -->
+        <article data-category="strategie" class="course-card flex flex-col justify-between rounded-3xl bg-white border border-slate-200/90 hover:border-quebec-blue/50 p-7 sm:p-8 shadow-sm hover:shadow-xl transition-all duration-300">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+              <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-indigo-100 text-indigo-900">
+                Stratégie & Automatisation
+              </span>
+              <span class="text-xs font-semibold text-slate-500 flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-quebec-royal" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                2 jours (14 heures) • En ligne / En entreprise à Québec et environs
+              </span>
+            </div>
+
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-3">
+              Intégration de l'IA, gouvernance des données (Loi 25) et stratégie
+            </h3>
+            <p class="text-sm text-slate-600 mb-5 leading-relaxed">
+              Destinée aux gestionnaires, dirigeants et responsables TI souhaitant structurer une feuille de route IA rentable, sécuritaire et conforme au cadre réglementaire québécois.
+            </p>
+
+            <div class="space-y-2.5 mb-7 pt-4 border-t border-slate-100">
+              <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Points clés du programme :</p>
+              <ul class="space-y-2 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-quebec-blue font-bold">✓</span>
+                  <span>Identification et priorisation des projets IA à fort retour sur investissement (ROI)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-quebec-blue font-bold">✓</span>
+                  <span>Cadre de gouvernance des données, gestion des risques et conformité à la Loi 25</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-quebec-blue font-bold">✓</span>
+                  <span>Architecture d'assistants internes (Claude, ChatGPT, Copilot, Gemini) connectés à vos bases documentaires et ERP</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <button type="button" data-course="Intégration de l'IA, gouvernance des données (Loi 25) et stratégie" class="select-course-btn w-full py-3.5 px-6 rounded-xl bg-quebec-sky hover:bg-quebec-blue text-quebec-blue hover:text-white font-bold text-sm transition-all flex items-center justify-center gap-2">
+            <span>Sélectionner pour une soumission</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </button>
+        </article>
+
+        <!-- Formation 4 : Sur mesure -->
+        <article data-category="all" class="course-card flex flex-col justify-between rounded-3xl bg-white border border-slate-200/90 hover:border-quebec-blue/50 p-7 sm:p-8 shadow-sm hover:shadow-xl transition-all duration-300">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+              <span class="px-3.5 py-1 rounded-full text-xs font-bold bg-sky-100 text-quebec-blue">
+                Niveau Sur mesure
+              </span>
+              <span class="text-xs font-semibold text-slate-500 flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-quebec-royal" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                Demi-journée ou sur mesure • En ligne ou à Québec et environs
+              </span>
+            </div>
+
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mb-3">
+              Ateliers pratiques sur mesure pour équipes (Ventes, RH, Gestion de projet)
+            </h3>
+            <p class="text-sm text-slate-600 mb-5 leading-relaxed">
+              Un atelier conçu spécifiquement autour des défis quotidiens de votre département : prospection commerciale, dotation RH, approvisionnement ou suivi de projets TI.
+            </p>
+
+            <div class="space-y-2.5 mb-7 pt-4 border-t border-slate-100">
+              <p class="text-xs font-bold uppercase tracking-wider text-slate-400">Points clés du programme :</p>
+              <ul class="space-y-2 text-sm text-slate-700">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-quebec-blue font-bold">✓</span>
+                  <span>Rencontre préparatoire pour cibler vos outils et goulots d'étranglement réels</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-quebec-blue font-bold">✓</span>
+                  <span>Création en direct d'une banque de modèles de requêtes prêts à l'emploi pour l'équipe</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-quebec-blue font-bold">✓</span>
+                  <span>Accompagnement pas-à-pas avec exercices appliqués à votre secteur d'activité</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <button type="button" data-course="Ateliers pratiques sur mesure pour équipes (Ventes, RH, Gestion de projet)" class="select-course-btn w-full py-3.5 px-6 rounded-xl bg-quebec-sky hover:bg-quebec-blue text-quebec-blue hover:text-white font-bold text-sm transition-all flex items-center justify-center gap-2">
+            <span>Sélectionner pour une soumission</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </button>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4) SECTION NOS FORMATEURS (BADREDDINE ZEGGAR & HICHEM DJAMA)
+         ===================================================================== -->
+    <section id="formateurs" class="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 bg-white border-y border-slate-200/80">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto space-y-3 mb-16">
+          <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-quebec-sky text-quebec-blue">
+            Nos Formateurs
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900">
+            Deux praticiens chevronnés ancrés dans l’écosystème québécois
+          </h2>
+          <p class="text-slate-600 text-base sm:text-lg">
+            Nos formations sont animées directement par les co-fondateurs d'IAdici, alliant rigueur en gestion de projet TI, maîtrise des systèmes d'entreprise et pédagogie accessible.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-8 lg:gap-10">
+          
+          <!-- Profil 1 : Badreddine Zeggar -->
+          <div class="rounded-3xl bg-quebec-ice border border-slate-200 p-7 sm:p-9 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex flex-col sm:flex-row sm:items-center gap-5 mb-6">
+                <!-- Avatar élégant BZ -->
+                <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-quebec-deep via-quebec-blue to-quebec-royal text-white flex items-center justify-center font-display font-extrabold text-2xl shadow-lg shadow-quebec-blue/20 shrink-0">
+                  BZ
+                </div>
+                <div>
+                  <h3 class="font-display text-2xl font-bold text-slate-900">Badreddine Zeggar</h3>
+                  <p class="text-sm font-semibold text-quebec-blue mt-1">
+                    Co-fondateur & Formateur Senior — Gestion de projet TI, ERP & Automatisation IA
+                  </p>
+                </div>
+              </div>
+
+              <p class="text-sm sm:text-base text-slate-700 leading-relaxed mb-6">
+                Gestionnaire de projets technologiques certifié <strong>PMP</strong>, Badreddine possède une solide expérience auprès des PME et distributeurs québécois en analyse fonctionnelle, déploiement de solutions ERP (dont <strong>Microsoft Dynamics 365</strong>) et optimisation des opérations. Il accompagne les équipes dans l'intégration concrète de l'intelligence artificielle pour automatiser les processus d'affaires et accélérer la prise de décision.
+              </p>
+
+              <!-- Badges de compétences -->
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-quebec-blue">Gestion de projet TI</span>
+                <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-quebec-blue">Certifié PMP</span>
+                <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-quebec-blue">ERP & Dynamics 365</span>
+                <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-quebec-blue">Automatisation IA</span>
+                <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-quebec-blue">Transformation numérique</span>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs text-slate-500">
+              <span>Basé à Québec • En entreprise dans la Capitale-Nationale & en ligne</span>
+              <a href="https://www.linkedin.com/in/zeggar" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-semibold text-quebec-blue hover:underline">
+                <span>Profil LinkedIn</span>
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Profil 2 : Hichem Djama -->
+          <div class="rounded-3xl bg-quebec-ice border border-slate-200 p-7 sm:p-9 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex flex-col sm:flex-row sm:items-center gap-5 mb-6">
+                <!-- Avatar élégant HD -->
+                <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-quebec-royal via-quebec-blue to-quebec-deep text-white flex items-center justify-center font-display font-extrabold text-2xl shadow-lg shadow-quebec-blue/20 shrink-0">
+                  HD
+                </div>
+                <div>
+                  <h3 class="font-display text-2xl font-bold text-slate-900">Hichem Djama</h3>
+                  <p class="text-sm font-semibold text-quebec-blue mt-1">
+                    Co-fondateur & Formateur Senior — Stratégie IA, Données & Solutions Numériques
+                  </p>
+                </div>
+              </div>
+
+              <p class="text-sm sm:text-base text-slate-700 leading-relaxed mb-6">
+                Spécialiste en architecture de solutions numériques, valorisation des données et adoption pratique de l'intelligence artificielle générative, Hichem aide les organisations québécoises à structurer des usages performants, éthiques et sécuritaires de l'IA. Il se distingue par sa capacité à vulgariser les technologies émergentes en ateliers concrets immédiatement applicables par les équipes.
+              </p>
+
+              <!-- Badges de compétences -->
+              <div class="flex flex-wrap gap-2 mb-6">
+                <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-quebec-blue">IA Générative</span>
+                <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-quebec-blue">Architecture TI</span>
+                <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-quebec-blue">Conseil stratégique</span>
+                <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-quebec-blue">Gouvernance & Données</span>
+                <span class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-xs font-semibold text-quebec-blue">Formation pratique</span>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-200/80 flex items-center justify-between text-xs text-slate-500">
+              <span>Basé à Québec • En entreprise dans la Capitale-Nationale & en ligne</span>
+              <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-semibold text-quebec-blue hover:underline">
+                <span>Profil LinkedIn</span>
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Note discrète pour personnalisation ultérieure -->
+        <p class="text-center text-xs text-slate-400 mt-8">
+          * Les liens LinkedIn directs et portraits photographiques officiels peuvent être mis à jour à tout moment dans le code source.
+        </p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5) SECTION À PROPOS & SUBVENTIONS QUÉBEC
+         ===================================================================== -->
+    <section id="apropos" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="rounded-3xl bg-gradient-to-r from-quebec-sky via-white to-quebec-sky border border-blue-200/80 p-8 sm:p-12">
+        <div class="grid lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8 space-y-4">
+            <span class="text-xs font-bold uppercase tracking-wider text-quebec-blue">Pourquoi choisir IAdici ?</span>
+            <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900">
+              Une approche pensée pour les réalités des organisations du Québec
+            </h2>
+            <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+              Chez <strong>IAdici</strong>, nous croyons que l’intelligence artificielle doit demeurer un levier humain, accessible et sécuritaire. Plutôt que des discours théoriques déconnectés du terrain, nous bâtissons des ateliers ancrés dans vos outils quotidiens (Microsoft 365, ERP, CRM) tout en respectant les exigences québécoises en matière de protection des renseignements personnels (<strong>Loi 25</strong>).
+            </p>
+            <div class="grid sm:grid-cols-2 gap-4 pt-2">
+              <div class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-quebec-blue text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                <p class="text-xs sm:text-sm text-slate-700"><strong>Loi 90 (règle du 1 %) :</strong> Nos formations professionnelles peuvent contribuer au développement des compétences de la main-d'œuvre, selon les critères d'admissibilité en vigueur au Québec.</p>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-quebec-blue text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                <p class="text-xs sm:text-sm text-slate-700"><strong>Québec, Capitale-Nationale et environs :</strong> Formations en présentiel dans la ville de Québec, la région de la Capitale-Nationale et ses environs, ou en classe virtuelle interactive accessible de partout.</p>
+              </div>
+            </div>
+          </div>
+          <div class="lg:col-span-4 flex flex-col items-center lg:items-end justify-center">
+            <div class="w-full rounded-2xl bg-white p-6 border border-blue-100 shadow-md text-center">
+              <p class="text-xs font-bold uppercase tracking-wider text-quebec-royal mb-1">Accompagnement PME</p>
+              <p class="font-display text-3xl font-extrabold text-quebec-blue mb-2">Sur mesure</p>
+              <p class="text-xs text-slate-600 mb-5">Diagnostic rapide de vos besoins et proposition détaillée sous 24 à 48h ouvrables.</p>
+              <a href="#soumission" class="block w-full py-3 px-4 rounded-xl bg-quebec-blue hover:bg-quebec-royal text-white font-bold text-sm transition-colors">
+                Planifier un échange
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6) SECTION CHAÎNE YOUTUBE "IAdici"
+         ===================================================================== -->
+    <section id="youtube" class="py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-200">
+      <div class="rounded-3xl bg-slate-900 text-white p-8 sm:p-12 shadow-xl overflow-hidden relative">
+        <div class="grid lg:grid-cols-12 gap-10 items-center">
+          
+          <!-- Description & Bouton YouTube -->
+          <div class="lg:col-span-6 space-y-6">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-600/20 border border-red-500/40 text-red-300 text-xs font-bold uppercase tracking-wider">
+              <svg class="w-4 h-4 text-red-500" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              <span>Ressources vidéo gratuites</span>
+            </div>
+
+            <h2 class="font-display text-3xl sm:text-4xl font-extrabold leading-tight">
+              Apprenez gratuitement sur la chaîne YouTube <span class="text-sky-400">IAdici</span>
+            </h2>
+
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              Retrouvez nos capsules vidéo pratiques en français québécois : tutoriels pas-à-pas sur Claude, ChatGPT, Copilot et Gemini, démonstrations d'automatisation pour PME et décryptages des enjeux de la Loi 25.
+            </p>
+
+            <div class="pt-2">
+              <!-- Lien YouTube facile à modifier via id="youtube-channel-link" -->
+              <a id="youtube-channel-link" href="https://www.youtube.com/@IAdici" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-3 px-7 py-4 rounded-2xl bg-red-600 hover:bg-red-500 text-white font-bold text-base shadow-lg shadow-red-600/30 transition-all transform hover:-translate-y-0.5">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                <span>Visiter la chaîne YouTube IAdici</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Capsules vidéo YouTube (liens cliquables) -->
+          <div class="lg:col-span-6 space-y-4">
+            <a href="https://www.youtube.com/shorts/ewe1Jkyo6Sk" target="_blank" rel="noopener noreferrer" class="group rounded-2xl bg-slate-800/90 border border-slate-700 p-5 flex items-center gap-4 hover:border-sky-400/50 hover:bg-slate-800 transition-colors">
+              <div class="w-16 h-12 rounded-xl bg-quebec-blue flex items-center justify-center shrink-0 group-hover:bg-red-600 transition-colors">
+                <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-sky-400">Capsule #1 • Initiation</span>
+                <h3 class="font-bold text-sm sm:text-base text-white group-hover:text-sky-300 transition-colors">L'IA, c'est quoi? Expliqué en 30 secondes pour les PME</h3>
+              </div>
+            </a>
+
+            <a href="https://www.youtube.com/shorts/xp8FalfY2nA" target="_blank" rel="noopener noreferrer" class="group rounded-2xl bg-slate-800/90 border border-slate-700 p-5 flex items-center gap-4 hover:border-sky-400/50 hover:bg-slate-800 transition-colors">
+              <div class="w-16 h-12 rounded-xl bg-quebec-royal flex items-center justify-center shrink-0 group-hover:bg-red-600 transition-colors">
+                <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-sky-400">Capsule #2 • Prompts</span>
+                <h3 class="font-bold text-sm sm:text-base text-white group-hover:text-sky-300 transition-colors">La recette d'un bon prompt en 5 ingrédients</h3>
+              </div>
+            </a>
+
+            <a href="https://www.youtube.com/shorts/wbWfwZrHFOI" target="_blank" rel="noopener noreferrer" class="group rounded-2xl bg-slate-800/90 border border-slate-700 p-5 flex items-center gap-4 hover:border-sky-400/50 hover:bg-slate-800 transition-colors">
+              <div class="w-16 h-12 rounded-xl bg-quebec-deep border border-blue-500/40 flex items-center justify-center shrink-0 group-hover:bg-red-600 transition-colors">
+                <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+              </div>
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-sky-400">Capsule #3 • Productivité</span>
+                <h3 class="font-bold text-sm sm:text-base text-white group-hover:text-sky-300 transition-colors">5 tâches de bureau à confier à l'IA cette semaine</h3>
+              </div>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7) SECTION DEMANDER UNE SOUMISSION (FORMULAIRE PRÊT POUR FORMSPREE)
+         ===================================================================== -->
+    <section id="soumission" class="py-20 lg:py-24 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+      <div class="rounded-3xl bg-white border border-slate-200 p-6 sm:p-10 lg:p-12 shadow-xl">
+        
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="inline-block px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-quebec-sky text-quebec-blue mb-3">
+            Soumission gratuite & sans engagement
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 mb-3">
+            Demander une soumission
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base">
+            Décrivez vos besoins de formation et recevez une proposition adaptée à votre équipe et à votre budget sous 24 à 48 heures ouvrables.
+          </p>
+        </div>
+
+        <!-- Formulaire connecté directement à Formspree (https://formspree.io/f/mrpkekby) -->
+        <form id="quote-form" action="https://formspree.io/f/mrpkekby" method="POST" class="space-y-6">
+          <input type="hidden" name="_subject" value="Nouvelle demande de soumission - IAdici Québec">
+          <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off">
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            <!-- Nom complet -->
+            <div>
+              <label for="fullName" class="block text-sm font-semibold text-slate-800 mb-2">Nom complet <span class="text-quebec-blue">*</span></label>
+              <input type="text" id="fullName" name="nom_complet" required placeholder="Ex : Marie-Pier Tremblay"
+                class="w-full px-4 py-3.5 rounded-xl bg-quebec-ice border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-quebec-blue focus:ring-2 focus:ring-quebec-blue/20 transition-all">
+            </div>
+
+            <!-- Entreprise / Organisation -->
+            <div>
+              <label for="company" class="block text-sm font-semibold text-slate-800 mb-2">Entreprise / Organisation <span class="text-quebec-blue">*</span></label>
+              <input type="text" id="company" name="entreprise" required placeholder="Ex : Distribution Cap-Rouge Inc."
+                class="w-full px-4 py-3.5 rounded-xl bg-quebec-ice border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-quebec-blue focus:ring-2 focus:ring-quebec-blue/20 transition-all">
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-3 gap-6">
+            <!-- Courriel professionnel -->
+            <div>
+              <label for="email" class="block text-sm font-semibold text-slate-800 mb-2">Courriel professionnel <span class="text-quebec-blue">*</span></label>
+              <input type="email" id="email" name="email" required placeholder="mp.tremblay@entreprise.ca"
+                class="w-full px-4 py-3.5 rounded-xl bg-quebec-ice border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-quebec-blue focus:ring-2 focus:ring-quebec-blue/20 transition-all">
+            </div>
+
+            <!-- Téléphone -->
+            <div>
+              <label for="phone" class="block text-sm font-semibold text-slate-800 mb-2">Téléphone <span class="text-quebec-blue">*</span></label>
+              <input type="tel" id="phone" name="telephone" required placeholder="Ex : (418) 555-0192"
+                class="w-full px-4 py-3.5 rounded-xl bg-quebec-ice border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-quebec-blue focus:ring-2 focus:ring-quebec-blue/20 transition-all">
+            </div>
+
+            <!-- Ville / Région au Québec -->
+            <div>
+              <label for="city" class="block text-sm font-semibold text-slate-800 mb-2">Ville / Région <span class="text-quebec-blue">*</span></label>
+              <input type="text" id="city" name="ville_region" required placeholder="Ex : Québec, Lévis, Charlevoix..."
+                class="w-full px-4 py-3.5 rounded-xl bg-quebec-ice border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-quebec-blue focus:ring-2 focus:ring-quebec-blue/20 transition-all">
+            </div>
+          </div>
+
+          <!-- Formation souhaitée (synchronisée avec les cartes) -->
+          <div>
+            <label for="courseSelect" class="block text-sm font-semibold text-slate-800 mb-2">Formation souhaitée <span class="text-quebec-blue">*</span></label>
+            <select id="courseSelect" name="formation" required
+              class="w-full px-4 py-3.5 rounded-xl bg-quebec-ice border border-slate-300 text-slate-900 focus:outline-none focus:border-quebec-blue focus:ring-2 focus:ring-quebec-blue/20 transition-all">
+              <option value="" disabled selected>-- Choisissez une formation dans la liste --</option>
+              <option value="Maîtriser l'IA générative au quotidien (Claude, ChatGPT, Copilot, Gemini)">Maîtriser l'IA générative au quotidien (Claude, ChatGPT, Copilot, Gemini) — Initiation</option>
+              <option value="Microsoft Copilot & Automatisation des processus d'affaires (PME)">Microsoft Copilot & Automatisation des processus d'affaires (PME) — Productivité</option>
+              <option value="Intégration de l'IA, gouvernance des données (Loi 25) et stratégie">Intégration de l'IA, gouvernance des données (Loi 25) et stratégie — Stratégie</option>
+              <option value="Ateliers pratiques sur mesure pour équipes (Ventes, RH, Gestion de projet)">Ateliers pratiques sur mesure pour équipes (Ventes, RH, Gestion de projet) — Sur mesure</option>
+            </select>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            <!-- Nombre de participants -->
+            <div>
+              <label for="participants" class="block text-sm font-semibold text-slate-800 mb-2">Nombre de participants <span class="text-quebec-blue">*</span></label>
+              <select id="participants" name="participants" required
+                class="w-full px-4 py-3.5 rounded-xl bg-quebec-ice border border-slate-300 text-slate-900 focus:outline-none focus:border-quebec-blue focus:ring-2 focus:ring-quebec-blue/20 transition-all">
+                <option value="1 participant">1 participant (Coaching individuel)</option>
+                <option value="2 à 5 participants">2 à 5 participants (Petite équipe)</option>
+                <option value="6 à 15 participants" selected>6 à 15 participants (Groupe entreprise)</option>
+                <option value="15+ participants">15+ participants (Plusieurs cohortes)</option>
+              </select>
+            </div>
+
+            <!-- Format préféré -->
+            <div>
+              <label class="block text-sm font-semibold text-slate-800 mb-2">Format préféré <span class="text-quebec-blue">*</span></label>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+                <label class="cursor-pointer">
+                  <input type="radio" name="format" value="En ligne en direct" class="peer sr-only" checked>
+                  <div class="text-center py-3 px-2 rounded-xl bg-quebec-ice border border-slate-300 text-xs font-semibold text-slate-700 peer-checked:border-quebec-blue peer-checked:bg-quebec-sky peer-checked:text-quebec-blue transition-all">
+                    En ligne en direct
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="format" value="En présentiel (Québec et Capitale-Nationale)" class="peer sr-only">
+                  <div class="text-center py-3 px-2 rounded-xl bg-quebec-ice border border-slate-300 text-xs font-semibold text-slate-700 peer-checked:border-quebec-blue peer-checked:bg-quebec-sky peer-checked:text-quebec-blue transition-all">
+                    En présentiel (Québec)
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="format" value="Hybride" class="peer sr-only">
+                  <div class="text-center py-3 px-2 rounded-xl bg-quebec-ice border border-slate-300 text-xs font-semibold text-slate-700 peer-checked:border-quebec-blue peer-checked:bg-quebec-sky peer-checked:text-quebec-blue transition-all">
+                    Hybride
+                  </div>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Détails de vos besoins -->
+          <div>
+            <label for="projectDetails" class="block text-sm font-semibold text-slate-800 mb-2">Détails de vos besoins</label>
+            <textarea id="projectDetails" name="details_besoins" rows="4" placeholder="Précisez vos outils actuels (Microsoft 365, Google Workspace, ERP), vos objectifs d'équipe ou la période souhaitée..."
+              class="w-full px-4 py-3.5 rounded-xl bg-quebec-ice border border-slate-300 text-slate-900 placeholder-slate-400 focus:outline-none focus:border-quebec-blue focus:ring-2 focus:ring-quebec-blue/20 transition-all"></textarea>
+          </div>
+
+          <!-- Bouton de soumission -->
+          <div class="pt-2">
+            <button type="submit" id="submit-btn" class="w-full py-4 px-8 rounded-2xl bg-gradient-to-r from-quebec-blue to-quebec-royal hover:from-quebec-deep hover:to-quebec-blue text-white font-bold text-base shadow-lg shadow-quebec-blue/25 transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-3 disabled:opacity-75 disabled:cursor-not-allowed">
+              <svg id="submit-spinner" class="hidden animate-spin w-5 h-5 text-white" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+              </svg>
+              <span id="submit-btn-text">Envoyer ma demande de soumission</span>
+              <svg id="submit-icon" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+              </svg>
+            </button>
+          </div>
+        </form>
+
+        <!-- Zone de confirmation dynamique -->
+        <div id="form-feedback" class="hidden mt-8 rounded-2xl p-6 sm:p-8 border transition-all" role="status" aria-live="polite"></div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       8) PIED DE PAGE (FOOTER)
+       ===================================================================== -->
+  <footer class="bg-quebec-deep text-white pt-16 pb-10 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid md:grid-cols-4 gap-10 pb-12 border-b border-white/15">
+        
+        <!-- Marque IAdici -->
+        <div class="md:col-span-2 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-white flex items-center justify-center">
+              <svg class="w-6 h-6 text-quebec-blue" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20 4L22.6 10.5L28 9.2L25.5 15.2L30 17.5L23.5 19.5H16.5L10 17.5L14.5 15.2L12 9.2L17.4 10.5L20 4Z" fill="#003399"/>
+                <circle cx="13" cy="24" r="4.5" stroke="#003399" stroke-width="2"/>
+                <circle cx="27" cy="24" r="4.5" stroke="#003399" stroke-width="2"/>
+                <path d="M20 19.5V34M13 24H18M27 24H22" stroke="#003399" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <span class="font-display font-extrabold text-xl text-white">IAdici</span>
+              <span class="block text-xs text-sky-200">L'intelligence artificielle d'ici</span>
+            </div>
+          </div>
+          <p class="text-sm text-blue-100 max-w-md leading-relaxed">
+            Formation, accompagnement pratique et gouvernance en intelligence artificielle pour les PME et professionnels de Québec, de la Capitale-Nationale et des environs — en présentiel ou en ligne.
+          </p>
+          <p class="text-sm font-semibold text-sky-200">
+            Fièrement conçu au Québec ⚜️🍁🍀
+          </p>
+        </div>
+
+        <!-- Liens rapides -->
+        <div>
+          <h3 class="font-display font-bold text-sm uppercase tracking-wider text-sky-200 mb-4">Navigation</h3>
+          <ul class="space-y-2.5 text-sm text-blue-100">
+            <li><a href="#formations" class="hover:text-white transition-colors">Catalogue des formations</a></li>
+            <li><a href="#formateurs" class="hover:text-white transition-colors">Nos formateurs</a></li>
+            <li><a href="#apropos" class="hover:text-white transition-colors">À propos & Loi 90</a></li>
+            <li><a href="#soumission" class="hover:text-white transition-colors">Demander une soumission</a></li>
+          </ul>
+        </div>
+
+        <!-- Chaîne YouTube & Contact -->
+        <div>
+          <h3 class="font-display font-bold text-sm uppercase tracking-wider text-sky-200 mb-4">Communauté & Contact</h3>
+          <ul class="space-y-3 text-sm text-blue-100">
+            <li>
+              <a href="https://www.youtube.com/@IAdici" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-white font-semibold hover:text-sky-200 transition-colors">
+                <svg class="w-5 h-5 text-red-400" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                <span>Chaîne YouTube IAdici</span>
+              </a>
+            </li>
+            <li>Courriel : <a href="mailto:bonjour@iadici.ca" class="hover:text-white underline">bonjour@iadici.ca</a></li>
+            <li>Ville de Québec, Capitale-Nationale et environs, QC, Canada</li>
+            <li>Formations en ligne offertes partout</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bas de page & Conformité Loi 25 -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-blue-200">
+        <p>© 2026 IAdici — Tous droits réservés.</p>
+        <div class="flex flex-wrap items-center gap-4">
+          <button type="button" id="open-legal-modal" class="hover:text-white underline transition-colors">
+            Mentions légales & Conformité Loi 25
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modale Mentions Légales & Loi 25 -->
+  <div id="legal-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4">
+    <div class="bg-white border border-slate-200 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl space-y-4 text-slate-800">
+      <div class="flex items-center justify-between border-b border-slate-200 pb-4">
+        <h3 class="font-display text-lg font-bold text-quebec-blue">Mentions légales & Protection des renseignements (Loi 25)</h3>
+        <button type="button" id="close-legal-modal" class="p-2 rounded-xl text-slate-400 hover:text-slate-700 hover:bg-slate-100">✕</button>
+      </div>
+      <div class="text-xs sm:text-sm text-slate-600 space-y-3 leading-relaxed max-h-80 overflow-y-auto pr-1">
+        <p><strong class="text-slate-900">Éditeur :</strong> IAdici — Organisme de formation et de conseil en intelligence artificielle au Québec (Canada).</p>
+        <p><strong class="text-slate-900">Conformité à la Loi 25 (Québec) :</strong> Les renseignements personnels recueillis via notre formulaire de demande de soumission (nom, courriel, téléphone, entreprise, ville) sont utilisés exclusivement pour préparer et transmettre votre offre de formation. Aucun renseignement n'est vendu ou partagé à des tiers.</p>
+        <p><strong class="text-slate-900">Responsable de la protection des renseignements personnels :</strong> Pour toute demande d'accès ou de rectification, écrivez à <a href="mailto:confidentialite@iadici.ca" class="text-quebec-blue font-semibold hover:underline">confidentialite@iadici.ca</a>.</p>
+      </div>
+      <div class="pt-2 text-right">
+        <button type="button" id="confirm-legal-modal" class="px-5 py-2.5 rounded-xl bg-quebec-blue text-white font-semibold text-sm hover:bg-quebec-royal transition-colors">
+          Fermer
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       LOGIQUE JAVASCRIPT INTERACTIVE
+       ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      
+      // 1. MENU MOBILE
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+        mobileLinks.forEach(link => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+          });
+        });
+      }
+
+      // 2. FILTRES DYNAMIQUES DU CATALOGUE
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const courseCards = document.querySelectorAll('.course-card');
+
+      filterButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          const selectedFilter = button.getAttribute('data-filter');
+
+          filterButtons.forEach(btn => {
+            btn.classList.remove('bg-quebec-blue', 'text-white', 'shadow-md', 'shadow-quebec-blue/20');
+            btn.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+          });
+
+          button.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+          button.classList.add('bg-quebec-blue', 'text-white', 'shadow-md', 'shadow-quebec-blue/20');
+
+          courseCards.forEach(card => {
+            const cardCategory = card.getAttribute('data-category');
+            if (selectedFilter === 'all' || cardCategory === selectedFilter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // 3. SYNCHRONISATION DES BOUTONS "SÉLECTIONNER POUR UNE SOUMISSION"
+      const selectCourseButtons = document.querySelectorAll('.select-course-btn');
+      const courseSelectDropdown = document.getElementById('courseSelect');
+      const soumissionSection = document.getElementById('soumission');
+
+      selectCourseButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const courseValue = btn.getAttribute('data-course');
+          
+          if (courseSelectDropdown && courseValue) {
+            courseSelectDropdown.value = courseValue;
+            courseSelectDropdown.classList.add('ring-2', 'ring-quebec-blue', 'border-quebec-blue');
+            setTimeout(() => {
+              courseSelectDropdown.classList.remove('ring-2', 'ring-quebec-blue');
+            }, 1800);
+          }
+
+          if (soumissionSection) {
+            soumissionSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+
+      // 4. FORMULAIRE DE SOUMISSION EN DIRECT VIA FORMSPREE AJAX
+      const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mrpkekby';
+      const quoteForm = document.getElementById('quote-form');
+      const formFeedback = document.getElementById('form-feedback');
+      const submitBtn = document.getElementById('submit-btn');
+      const submitBtnText = document.getElementById('submit-btn-text');
+      const submitSpinner = document.getElementById('submit-spinner');
+      const submitIcon = document.getElementById('submit-icon');
+
+      function escapeHTML(str) {
+        const div = document.createElement('div');
+        div.textContent = str || '';
+        return div.innerHTML;
+      }
+
+      if (quoteForm && formFeedback) {
+        quoteForm.addEventListener('submit', async (event) => {
+          event.preventDefault();
+
+          const formData = new FormData(quoteForm);
+          const summary = {
+            nom: formData.get('nom_complet'),
+            entreprise: formData.get('entreprise'),
+            courriel: formData.get('email'),
+            telephone: formData.get('telephone'),
+            ville: formData.get('ville_region'),
+            formation: formData.get('formation'),
+            participants: formData.get('participants'),
+            format: formData.get('format'),
+            details: formData.get('details_besoins')
+          };
+
+          // État de chargement du bouton
+          submitBtn.disabled = true;
+          submitBtnText.textContent = 'Envoi de votre demande en cours...';
+          if (submitSpinner) submitSpinner.classList.remove('hidden');
+          if (submitIcon) submitIcon.classList.add('hidden');
+
+          try {
+            const response = await fetch(FORMSPREE_ENDPOINT, {
+              method: 'POST',
+              body: formData,
+              headers: {
+                'Accept': 'application/json'
+              }
+            });
+
+            if (response.ok) {
+              formFeedback.className = 'mt-8 rounded-2xl p-6 sm:p-8 border border-emerald-300 bg-emerald-50/90 text-slate-800 shadow-sm';
+              formFeedback.innerHTML = `
+                <div class="flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0 font-bold text-lg shadow-sm">✓</div>
+                  <div class="space-y-3 w-full">
+                    <div>
+                      <h3 class="font-display text-lg sm:text-xl font-bold text-emerald-950">Merci ! Votre demande de soumission a bien été transmise.</h3>
+                      <p class="text-sm text-emerald-900 mt-1">
+                        Bonjour <strong>${escapeHTML(summary.nom)}</strong>, Badreddine et Hichem ont bien reçu votre demande pour <strong>${escapeHTML(summary.entreprise)}</strong> (${escapeHTML(summary.ville)}). Nous vous répondrons à <strong>${escapeHTML(summary.courriel)}</strong> sous 24 à 48h ouvrables.
+                      </p>
+                    </div>
+                    <div class="grid sm:grid-cols-2 gap-3 p-4 rounded-xl bg-white border border-emerald-200/80 text-xs sm:text-sm">
+                      <div><span class="text-slate-500">Formation :</span> <strong class="text-quebec-blue">${escapeHTML(summary.formation)}</strong></div>
+                      <div><span class="text-slate-500">Participants :</span> <strong class="text-slate-900">${escapeHTML(summary.participants)}</strong></div>
+                      <div><span class="text-slate-500">Format préféré :</span> <strong class="text-slate-900">${escapeHTML(summary.format)}</strong></div>
+                      <div><span class="text-slate-500">Téléphone :</span> <strong class="text-slate-900">${escapeHTML(summary.telephone)}</strong></div>
+                    </div>
+                  </div>
+                </div>
+              `;
+              formFeedback.classList.remove('hidden');
+              quoteForm.reset();
+            } else {
+              const data = await response.json().catch(() => ({}));
+              const errorMsg = (data.errors && data.errors.length > 0)
+                ? data.errors.map(err => escapeHTML(err.message)).join(', ')
+                : 'Impossible de transmettre le formulaire pour le moment.';
+              throw new Error(errorMsg);
+            }
+          } catch (error) {
+            formFeedback.className = 'mt-8 rounded-2xl p-6 border border-red-300 bg-red-50 text-red-900 text-sm';
+            formFeedback.innerHTML = `
+              <div class="flex items-start gap-3">
+                <span class="font-bold text-red-600 text-base">!</span>
+                <div>
+                  <strong>Une erreur s'est produite lors de l'envoi :</strong> ${escapeHTML(error.message)}<br>
+                  Veuillez réessayer ou nous écrire directement à <a href="mailto:bonjour@iadici.ca" class="underline font-bold">bonjour@iadici.ca</a>.
+                </div>
+              </div>
+            `;
+            formFeedback.classList.remove('hidden');
+          } finally {
+            submitBtn.disabled = false;
+            submitBtnText.textContent = 'Envoyer ma demande de soumission';
+            if (submitSpinner) submitSpinner.classList.add('hidden');
+            if (submitIcon) submitIcon.classList.remove('hidden');
+            formFeedback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          }
+        });
+      }
+
+      // 5. MODALE MENTIONS LÉGALES & LOI 25
+      const legalModal = document.getElementById('legal-modal');
+      const openLegalBtn = document.getElementById('open-legal-modal');
+      const closeLegalBtn = document.getElementById('close-legal-modal');
+      const confirmLegalBtn = document.getElementById('confirm-legal-modal');
+
+      function toggleLegalModal(show) {
+        if (!legalModal) return;
+        if (show) {
+          legalModal.classList.remove('hidden');
+          legalModal.classList.add('flex');
+        } else {
+          legalModal.classList.add('hidden');
+          legalModal.classList.remove('flex');
+        }
+      }
+
+      if (openLegalBtn) openLegalBtn.addEventListener('click', () => toggleLegalModal(true));
+      if (closeLegalBtn) closeLegalBtn.addEventListener('click', () => toggleLegalModal(false));
+      if (confirmLegalBtn) confirmLegalBtn.addEventListener('click', () => toggleLegalModal(false));
+      if (legalModal) {
+        legalModal.addEventListener('click', (e) => {
+          if (e.target === legalModal) toggleLegalModal(false);
+        });
+      }
+    });
+  </script>
+</body>
+</html>
